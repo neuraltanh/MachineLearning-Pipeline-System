@@ -16,7 +16,7 @@ warnings.filterwarnings("ignore")
 parser = argparse.ArgumentParser(
 	description='Code to make ROC and PR plots from multiple ML runs (need _scores.txt files). \
 	Plots mean score over the balanced runs with stdev error bars.',
-	epilog='https://github.com/ShiuLab/ML_Pipeline/')
+	epilog='https://github.com/neuraltanh/MachineLearning-Pipeline-System/')
 
 # Info about input data
 parser.add_argument('-save', help='Output save name', default='plots')

@@ -12,7 +12,7 @@ parser = argparse.ArgumentParser(
 				' [2] t/f one-hot-encode categorical features,\n'+\
 				' [3] t/f remove duplicate rows,\n'+\
 				' [4] keep/drop columns.',
-	epilog='https://github.com/ShiuLab/ML_Pipeline/')
+	epilog='https://github.com/neuraltanh/MachineLearning-Pipeline-System/')
 
 # Info about input data
 parser.add_argument(
@@ -35,7 +35,7 @@ parser.add_argument(
 		'default to mode if feature is categorical (i.e. a string), '+\
 		'otherwise default=median',
 	default='median')
-parser.add_argument( #### Shiu: this is ambiguous, should be -drop_proportion
+parser.add_argument( #### neuraltanh: this is ambiguous, should be -drop_proportion
 	'-drop_percent', 
 	help='If > drop_percent of data is missing, feature will be dropped '+\
 		'instead of imputed, default=0.5', 
@@ -84,7 +84,7 @@ df = df.replace(['?', 'NA', 'na', 'n/a', '', '.'], np.nan)
 print('Snapshot of input data...')
 print(df.iloc[:5, :5])
 
-# Shiu: Catch situaton when label column name is incorrectly specified
+# neuraltanh: Catch situaton when label column name is incorrectly specified
 try:
 	df_classes = df[args.y_name]
 except KeyError:
@@ -99,7 +99,7 @@ print('\n\n### Dropping/imputing NAs... ###')
 cols_with_na = df.columns[df.isna().any()].tolist()
 print('\nNumber of columns with NAs: %i' % len(cols_with_na))
 
-# Shiu: Fix two issues,
+# neuraltanh: Fix two issues,
 #  1) drop_percent is misleading and people can be giving percent number
 #  2) If user does provide a drop_percent, it is not properly converted to
 #     a floating point number and a TypeError will be thrown.

@@ -1,5 +1,5 @@
 """
-PURPOSE: Functions for Shiu Lab ML-Pipeline
+PURPOSE: Functions for neuraltanh Lab ML-Pipeline
 
 """
 import sys

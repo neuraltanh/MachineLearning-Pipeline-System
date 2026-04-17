@@ -10,7 +10,7 @@ parser = argparse.ArgumentParser(
 	description='Define a test set that will be held out during feature selection \
 	and model training. For regression models (-type r), test will be a random X percent or n.\
 	For classification models (-type c), test will be X percent or number from each class',
-	epilog='https://github.com/ShiuLab')
+	epilog='https://github.com/neuraltanh')
 
 ### Input arguments ###
 # Required
