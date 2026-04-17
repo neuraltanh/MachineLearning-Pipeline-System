@@ -21,7 +21,7 @@ def main():
 			'Scikit-Learn. See README.md for more information about the '
 			'software needed, the pipeline and preprocessing/post-analysis '
 			'tools available!',
-		epilog='https://github.com/ShiuLab/ML-Pipeline')
+		epilog='https://github.com/neuraltanh/MachineLearning-Pipeline-System')
 
 	### Input arguments ###
 	# Required

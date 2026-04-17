@@ -18,7 +18,7 @@ conda activate ML_Pipeline
 1. Create a [GitHub Account](https://github.com/join)
 2. Download [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 3. [Configure](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) Git in your terminal
-4. Clone the [ML-Pipeline](https://github.com/ShiuLab/ML-Pipeline):
+4. Clone the [ML-Pipeline](https://github.com/neuraltanh/MachineLearning-Pipeline-System):
 ```
 git clone git@github.com:ShiuLab/ML-Pipeline.git
 ```
